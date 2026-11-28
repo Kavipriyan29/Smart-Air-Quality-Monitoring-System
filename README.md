@@ -90,7 +90,7 @@ High Status WaveForm :
 
 ## 👨‍💻 Team
 
-* Hariprasad M (23ECR068)
+* Kavipriyan J (23ECR103)
 * Kishorekumar S (23ECR117)
 * Krishnakumar VR (23ECR118)
 
